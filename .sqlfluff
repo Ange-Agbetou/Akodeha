@@ -1,0 +1,6 @@
+[sqlfluff]
+dialect = postgres
+exclude_rules = all
+
+[sqlfluff:indentation]
+indent_unit = tab

@@ -1,0 +1,1 @@
+drizzle/migrations/*.sql linguist-language=SQL diff=postgres

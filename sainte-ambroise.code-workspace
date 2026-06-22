@@ -1,0 +1,29 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "mssql.linter.enabled": false,
+    "mssql.enabled": false,
+    "sql.linter.enabled": false,
+    "ms-mssql.linter.enabled": false,
+    "ms-mssql.enabled": false,
+    "[sql]": {
+      "editor.defaultFormatter": null,
+      "editor.formatOnSave": false
+    },
+    "[mssql]": {
+      "editor.defaultFormatter": null,
+      "editor.formatOnSave": false
+    },
+    "problems.exclude": {
+      "**/*.sql": true,
+      "**/drizzle/**": true
+    },
+    "search.exclude": {
+      "drizzle/**": true
+    }
+  }
+}
